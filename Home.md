@@ -12,7 +12,7 @@ If you need help, feel free to ask the Custom Level Community in the [SMB Custom
 * Full Feature List
 * SMB Community Links
 
-# Building & Contributing
+## Building & Contributing
 * How to Build
 
 ## Credits
